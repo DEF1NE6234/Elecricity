@@ -1,0 +1,15 @@
+:root {
+    --space-s: 0.5rem;
+    --space-m: 1rem;
+    --space-l: 2rem;
+
+    --border-radius-s: 10px;
+    --border-radius-m: 25px;
+    --border-radius-l: 50px;
+
+    --background-color-primary: rgba(200, 208, 239, 0.5);
+    --background-color-secondary: #ffffff;
+    --background-color-thirdy: rgba(12, 53, 90, 0.5);
+
+    --text-color-primary: #0c355a;
+}
