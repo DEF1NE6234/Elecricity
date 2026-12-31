@@ -1,0 +1,108 @@
+.main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.main__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-l);
+}
+.main__part-1 {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: var(--space-l);
+    width: 100%;
+}
+.main__title {
+    color: var(--text-color-thirdy);
+    font-weight: 700;
+    font-size: clamp(1.3rem, 2.1vw, 2.625rem);
+}
+.main__label {
+    color: var(--text-color-secondary);
+    font-weight: 600;
+    font-size: clamp(1.3rem, 2.1vw, 1.5rem);
+}
+.main__svg {
+    width: 12.5vw;
+}
+.main__part-2 {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-l);
+}
+.main__img-1 {
+    width: 35vw;
+}
+.main__text-img {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    gap: var(--space-l);
+    align-self: stretch;
+}
+.main__text-block {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: var(--space-m);
+    width: 100%;
+}
+.main__img-block {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    width: 100%;
+}
+.main__part-3 {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-l);
+}
+.main__list {
+    width: 100%;
+    display: flex;
+    padding: var(--space-m) var(--space-l);
+    border-radius: var(--border-radius-m);
+    background-color: var(--background-color-primary);
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: var(--space-s);
+    list-style: circle;
+}
+
+.main__img-2 {
+    width: 100%;
+}
+
+@media screen and (max-width: 744px) {
+    .main__part-1 {
+        text-align: center;
+    }
+    .main__part-2 {
+        flex-direction: column;
+        text-align: center;
+    }
+    .main__svg {
+        width: 27.5vw;
+    }
+    .main__img-1 {
+        width: 80%;
+    }
+    .main__img-2 {
+        width: 80%;
+    }
+}
