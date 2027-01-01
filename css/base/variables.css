@@ -7,11 +7,12 @@
     --border-radius-m: 25px;
     --border-radius-l: 50px;
 
-    --background-color-primary: rgba(200, 208, 239, 0.75);
+    --background-color-primary: rgba(200, 208, 239, 0.9);
     --background-color-secondary: #ffffff;
     --background-color-thirdy: rgba(12, 53, 90, 0.5);
 
     --text-color-primary: #0c355a;
     --text-color-secondary: #4f4f4f;
     --text-color-thirdy: #302f30;
+    --text-color-black: #000000;
 }

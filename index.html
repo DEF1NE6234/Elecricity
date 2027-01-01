@@ -9,14 +9,14 @@
     <body>
         <header class="header">
             <div class="container header__container">
-                <div class="header__logo">
+                <a class="header__logo" href="index.html">
                     <img
                         class="header__logo-img"
                         src="img/logo.png"
-                        alt="Electricity logo"
+                        alt="===png==="
                     />
                     <p class="header__logo-title">Electricity</p>
-                </div>
+                </a>
                 <div class="header__buttons">
                     <input
                         type="checkbox"
@@ -55,16 +55,16 @@
                     <nav class="nav">
                         <ul class="nav__list">
                             <li class="nav__item">
-                                <a class="nav__link" href="#">main</a>
+                                <a class="nav__link" href="#hero">hero</a>
                             </li>
                             <li class="nav__item">
-                                <a class="nav__link" href="#">main</a>
+                                <a class="nav__link" href="#main">main</a>
                             </li>
                             <li class="nav__item">
-                                <a class="nav__link" href="#">main</a>
+                                <a class="nav__link" href="#about">about</a>
                             </li>
                             <li class="nav__item">
-                                <a class="nav__link" href="#">main</a>
+                                <a class="nav__link" href="#rules">rules</a>
                             </li>
                         </ul>
                     </nav>
@@ -72,14 +72,14 @@
             </div>
         </header>
         <main>
-            <section class="hero">
+            <section class="hero" id="hero">
                 <div class="container hero__container">
                     <div class="hero__img">
                         <h1 class="hero__title">Електрика</h1>
                     </div>
                 </div>
             </section>
-            <section class="main">
+            <section class="main" id="main">
                 <div class="container main__container">
                     <div class="main__part-1">
                         <h2 class="main__title">Що таке "електрика"?</h2>
@@ -160,6 +160,141 @@
                     </div>
                 </div>
             </section>
+            <section class="about" id="about">
+                <div class="container about__container">
+                    <div class="about__text-1">
+                        <h3 class="about__title">Звідки береться електрика?</h3>
+                        <p class="about__label">
+                            Електрику не добувають у готовому вигляді — її
+                            виробляють на електростанціях, перетворюючи інші
+                            види енергії (води, вітру, сонця, тепла чи атома) на
+                            електричний струм. Усі джерела поділяють на
+                            відновлювані (не вичерпуються в природі) та
+                            невідновлювані (мають обмежені запаси).
+                        </p>
+                    </div>
+                    <div class="about__text-2">
+                        <h3 class="about__title">Що таке електростанції?</h3>
+                        <ul class="about__list">
+                            <p class="about__list-title">
+                                Залежно від того, яке джерело енергії
+                                використовують, електростанції поділяють на
+                                кілька основних видів:
+                            </p>
+                            <li class="about__item">
+                                Теплові (ТЕС) — спалюють органічне паливо
+                                (вугілля, природний газ, мазут), щоб нагріти
+                                воду до пари. Пара обертає турбіну, з’єднану з
+                                генератором струму.
+                            </li>
+                            <li class="about__item">
+                                Атомні (АЕС) — виробляють тепло завдяки ядерній
+                                реакції поділу урану в реакторі. Далі, як і на
+                                ТЕС, утворюється пара, яка крутить турбіни.
+                                (Наприклад, найбільша в Європі — Запорізька АЕС,
+                                а в Україні також працюють Рівненська,
+                                Південноукраїнська та Хмельницька АЕС).
+                            </li>
+                            <li class="about__item">
+                                Гідроелектростанції (ГЕС) — використовують силу
+                                потоку води (річок або водосховищ), яка обертає
+                                гідротурбіни без спалювання палива.
+                            </li>
+                            <li class="about__item">
+                                Сонячні (СЕС) — перетворюють енергію сонячного
+                                світла безпосередньо на електричний струм за
+                                допомогою сонячних панелей (фотомодулів).
+                            </li>
+                            <li class="about__item">
+                                Вітрові (ВЕС) — використовують силу вітру, яка
+                                обертає великі лопаті вітрогенераторів.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            <section class="rules" id="rules">
+                <div class="container rules__container">
+                    <h4 class="rules__title">Правила енергобезпеки:</h4>
+                    <div class="rules__part">
+                        <h5 class="rules__sub-title">Вдома:</h5>
+                        <ul class="rules__list">
+                            <li class="rules__item">
+                                ❌ Не торкайся розеток, вимикачів і приладів
+                                мокрими руками — вода добре проводить струм.
+                            </li>
+                            <li class="rules__item">
+                                ❌ Не тягни за кабель, коли вимикаєш прилад із
+                                розетки — тримайся за вилку.
+                            </li>
+                            <li class="rules__item">
+                                ❌ Не користуйся пошкодженими проводами чи
+                                зламаними розетками й не ремонтуй їх самостійно.
+                            </li>
+                            <li class="rules__item">
+                                ❌ Не вмикай одночасно забагато потужних
+                                приладів в один подовжувач — це може спричинити
+                                перегрів і пожежу.
+                            </li>
+                            <li class="rules__item">
+                                ✅ Вимикай електроприлади з розетки перед
+                                чищенням, миттям або якщо йдеш надовго з дому.
+                            </li>
+                        </ul>
+                    </div>
+                    <img
+                        class="rules__img"
+                        src="img/lamps.jpg"
+                        alt="===jpg==="
+                    />
+                    <div class="rules__part">
+                        <h5 class="rules__sub-title">На вулиці:</h5>
+                        <ul class="rules__list">
+                            <li class="rules__item">
+                                ❌ Не підходь до обірваного проводу на землі
+                                ближче ніж на 8–10 метрів — струм може
+                                поширюватися землею (крокова напруга).
+                            </li>
+                            <li class="rules__item">
+                                ❌ Не залазь на опори ліній електропередач
+                                (ЛЕП), дерева поблизу них або на дахи вагонів і
+                                не заходь за огорожі трансформаторних
+                                підстанцій.
+                            </li>
+                            <li class="rules__item">
+                                ✅ Якщо бачиш небезпеку (обірваний провід чи
+                                іскріння) — відійди на безпечну відстань і
+                                повідом дорослих або службу порятунку (101 /
+                                112).
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="rules__svg-block">
+                        <img
+                            class="rules__svg"
+                            src="img/svg/acc.svg"
+                            alt="===svg==="
+                        />
+                    </div>
+                </div>
+            </section>
         </main>
+        <section class="footer" id="footer">
+            <div class="container footer__container">
+                <a class="header__logo" href="index.html">
+                    <img
+                        class="footer__logo-img"
+                        src="img/logo.png"
+                        alt="===png==="
+                    />
+                    <p class="footer__logo-title">Electricity</p>
+                </a>
+                <img
+                    class="footer__svg"
+                    src="img/svg/block-blue.svg"
+                    alt="===svg==="
+                />
+            </div>
+        </section>
     </body>
 </html>

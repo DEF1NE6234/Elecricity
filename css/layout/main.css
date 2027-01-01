@@ -74,7 +74,7 @@
 .main__list {
     width: 100%;
     display: flex;
-    padding: var(--space-m) var(--space-l);
+    padding: var(--space-m) calc(3 * var(--space-l));
     border-radius: var(--border-radius-m);
     background-color: var(--background-color-primary);
     flex-direction: column;
@@ -82,6 +82,11 @@
     justify-content: center;
     gap: var(--space-s);
     list-style: circle;
+}
+.main__item {
+    color: var(--text-color-black);
+    font-weight: 400;
+    font-size: clamp(1rem, 2vw, 1.875rem);
 }
 
 .main__img-2 {
@@ -104,5 +109,8 @@
     }
     .main__img-2 {
         width: 80%;
+    }
+    .main__list {
+        padding: calc(1.5 * var(--space-m));
     }
 }
